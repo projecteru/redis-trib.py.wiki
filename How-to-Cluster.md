@@ -1,6 +1,6 @@
 Redis-trib.py provides a set of CLI approaches to manipulate or retrieve information from Redis clusters. Here are some typical problems that Redis-trib.py could help to solve.
 
-# How to create a cluster?
+# How to create a cluster
 
 Precondition is that several Redis nodes, with `cluster-enabled` set to `yes`, are running, and those Redis nodes do not belong to any cluster yet.
 
@@ -143,8 +143,8 @@ To only execute the command at masters or slaves, add `--master-only` or `--slav
 
 Another example is to set the same `maxmemory` across each node. The command is
 
-    shell> redis-trib.py execute --addr 127.0.0.1:7004 config set maxmemory 2000m        
-    127.0.0.1:7005 +OK
-    127.0.0.1:7007 +OK
-    127.0.0.1:7006 +OK
-    127.0.0.1:7004 +OK
+    redis-trib.py execute --addr 127.0.0.1:7004 config set maxmemory 2000m        
+
+You could flush all the data in the cluster (this is DANGEROUS!) by
+
+    redis-trib.py execute --addr 127.0.0.1:7004 --master-only FLUSHALL
