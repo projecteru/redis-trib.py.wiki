@@ -49,7 +49,7 @@ And the cluster nodes will become
     02cf4d87f361ec8424d49eeb7939bd4f92842677 127.0.0.1:7001 master - 0 1472610420126 1 connected 0-8191
     5b785cff85591b52c99f1bfc9dd5738637780fa7 127.0.0.1:7000 myself,master - 0 0 0 connected 8192-16383
 
-# How to reshard the cluster
+# How to migrate slots
 
 You may notice that in the above operation the new comer does not undertake any data slots yet. So you may want to migrate slots between masters (you may also call this process as "reshard the data", or "balance the load").
 
