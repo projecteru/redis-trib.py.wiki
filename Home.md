@@ -6,4 +6,4 @@ You could use `pip` to install it
 
     pip install redis-trib
 
-And check our [how to cluster](./How_to_Cluster) manual page.
+And check our [how to cluster](./How-to-Cluster) manual page.
